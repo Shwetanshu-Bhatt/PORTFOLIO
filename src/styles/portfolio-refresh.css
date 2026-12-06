@@ -237,6 +237,7 @@ body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 
 @media (max-width: 840px) {
   .site-shell .site-section { padding-block: 4rem; }
+  .site-shell .editorial-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .site-shell .field-hero { padding-block: 3.5rem; }
   .site-shell .services-section .service-card:nth-child(2n) { border-right: 1px solid var(--border-color); }
   .site-shell .site-footer { width: 100%; padding: 1.25rem; }
@@ -244,7 +245,6 @@ body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 
 @media (max-width: 620px) {
   .site-shell .site-section { padding: 3.75rem 1rem; }
-  .site-shell .editorial-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .header-inner { width: min(100% - 2rem, 1180px); }
   .site-shell .field-hero { padding: 3.25rem 1rem 3.75rem; }
   .site-shell .field-hero h1 { font-size: clamp(3.15rem, 13vw, 4.4rem); }
