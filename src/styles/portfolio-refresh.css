@@ -100,7 +100,6 @@ body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSyst
 .hero-portrait-stage { aspect-ratio: .91; overflow: hidden; border: 1px solid var(--border-color); border-radius: 1.1rem; background: var(--bg-secondary); }
 .hero-portrait-stage::before, .hero-portrait-stage::after { display: none; }
 .hero-portrait { inset: 0; width: 100%; height: 100%; border: 0; border-radius: inherit; object-position: center 22%; filter: saturate(.86) contrast(1.02); }
-.hero-photo-index { top: .9rem; right: .9rem; bottom: auto; left: auto; padding: .4rem .55rem; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; color: white; background: rgba(25, 28, 25, .45); font-size: .52rem; writing-mode: horizontal-tb; }
 .field-hero-index { display: none; }
 
 /* Section rhythm and type */
