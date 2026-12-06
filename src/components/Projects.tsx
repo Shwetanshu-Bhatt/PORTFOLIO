@@ -10,6 +10,15 @@ const projectVisuals: Record<string, { status: string; caption: string; image?: 
   studysync: { status: 'LEARNING PLATFORM', caption: 'FEATURE DIAGRAM' },
 };
 
+const showcaseOrder = [
+  'lahit-animal-welfare',
+  'qa-engine',
+  'morrow-dental-clinic',
+  'studysync',
+  'ai-stock-predictor',
+  'haptic-hearing',
+];
+
 function ProjectArtwork({ id }: { id: string }) {
   const shared = { className: 'art-wire', strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
 
@@ -95,7 +104,13 @@ export default function Projects({ projects = staticProjects.projects }: { proje
   const [activeProjectIndex, setActiveProjectIndex] = useState(0);
   const [canMoveNext, setCanMoveNext] = useState(true);
   const projectTrackRef = useRef<HTMLDivElement>(null);
-  const orderedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.title));
+  const orderedProjects = [...projects].sort((a, b) => {
+    const aOrder = showcaseOrder.indexOf(a.id);
+    const bOrder = showcaseOrder.indexOf(b.id);
+    const aRank = aOrder === -1 ? Number.MAX_SAFE_INTEGER : aOrder;
+    const bRank = bOrder === -1 ? Number.MAX_SAFE_INTEGER : bOrder;
+    return aRank - bRank || a.title.localeCompare(b.title);
+  });
   const visibleProjects = showAllProjects ? orderedProjects : orderedProjects.slice(0, 4);
 
   const moveProjects = (direction: -1 | 1) => {
