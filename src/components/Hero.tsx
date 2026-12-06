@@ -1,13 +1,7 @@
 import Image from "next/image";
-import { personal, type Project } from "@/data";
+import { personal } from "@/data";
 
-export default function Hero({ featuredProject }: { featuredProject?: Project }) {
-  const featuredStat = featuredProject?.stats[0] || "";
-  const metricMatch = featuredStat.match(/^(\d+(?:\.\d+)?%?|\d+×)\s*(.*)$/i);
-  const metricValue = metricMatch?.[1] || "FIELD";
-  const metricLabel = metricMatch?.[2] || featuredStat || "SYSTEM NOTE";
-  const featuredTitle = featuredProject?.title || "Featured system";
-
+export default function Hero() {
   return (
     <section className="site-section hero-section field-hero" id="hero">
       <div className="section-inner field-hero-inner">
@@ -24,12 +18,11 @@ export default function Hero({ featuredProject }: { featuredProject?: Project })
           </div>
         </div>
 
-        <div className="hero-visual motion-reveal" role="img" aria-label={`Portrait of Shwetanshu Bhatt alongside a ${featuredTitle} result: ${metricValue} ${metricLabel}`}>
+        <div className="hero-visual motion-reveal" role="img" aria-label="Portrait of Shwetanshu Bhatt">
           <div className="hero-visual-meta"><span>Independent software engineer</span><span>Dehradun · India</span></div>
           <div className="hero-portrait-stage">
             <Image className="hero-portrait" src="/images/profile.png" alt="" width={720} height={900} priority sizes="(max-width: 900px) 90vw, 42vw" />
             <span className="hero-monogram" aria-hidden="true">SB</span>
-            <div className="hero-proof-card"><span>{featuredTitle}</span><strong>{metricValue}</strong><small>{metricLabel}</small></div>
             <span className="hero-photo-index" aria-hidden="true">01 / 06</span>
           </div>
         </div>
