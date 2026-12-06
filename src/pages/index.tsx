@@ -29,7 +29,7 @@ export default function Home({ projects }: { projects: Project[] }) {
 
   return (
     <>
-      <span style={{ position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px", overflow: "hidden", opacity: 0, whiteSpace: "nowrap", border: 0 }}>Impact-Site-Verification: 697ba342-725c-49c3-84b9-7a394c34a897</span>
+      <span aria-hidden="true" style={{ position: "absolute", width: "1px", height: "1px", padding: 0, margin: "-1px", overflow: "hidden", opacity: 0, whiteSpace: "nowrap", border: 0 }}>Impact-Site-Verification: 697ba342-725c-49c3-84b9-7a394c34a897</span>
       <Head>
         <title>Freelance Software Developer in Dehradun | Shwetanshu Bhatt</title>
         <meta name="description" content="Hire a freelance software developer in Dehradun for websites, web apps, backend APIs, Python, Next.js, PostgreSQL, AI automation, and cloud systems." />
