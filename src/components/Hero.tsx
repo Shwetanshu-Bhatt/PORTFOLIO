@@ -23,7 +23,6 @@ export default function Hero() {
           <div className="hero-portrait-stage">
             <Image className="hero-portrait" src="/images/profile.png" alt="" width={720} height={900} priority sizes="(max-width: 900px) 90vw, 42vw" />
             <span className="hero-monogram" aria-hidden="true">SB</span>
-            <span className="hero-photo-index" aria-hidden="true">01 / 06</span>
           </div>
         </div>
       </div>
